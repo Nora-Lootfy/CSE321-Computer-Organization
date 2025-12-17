@@ -286,8 +286,8 @@ Locality of reference is the tendency of a program to access a relatively small 
 
 * **Read Miss:**
 
-  1. **Read-through:** Load the word from memory into cache and read.
-  2. **No Read-through:** Read directly from memory without updating the cache.
+  1. **Read-through:** Read directly from memory while loading the block in the cache.
+  2. **No Read-through:** Load the word from memory into cache and read.
 
 
 **Write Policy**  
