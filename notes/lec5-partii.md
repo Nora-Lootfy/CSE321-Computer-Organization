@@ -20,20 +20,6 @@ Characteristics:
 * Parallelism is fixed before runtime.
 * Very dependent on compiler quality.
 
-#### **Static ILP Architectures**
-
-1. **SISD (Single Instruction, Single Data)**
-   Traditional sequential computers.
-
-2. **SIMD (Single Instruction, Multiple Data)**
-   One instruction operates on many data elements simultaneously.
-   Common in GPUs and vector processors.
-
-3. **MIMD (Multiple Instruction, Multiple Data)**
-   Multiple processors execute different instructions on different data streams.
-
-4. **MISD (Multiple Instruction, Single Data)**
-   Rare; instructions operate in parallel on the same data.
 
 #### **VLIW (Very Long Instruction Word)**
 
